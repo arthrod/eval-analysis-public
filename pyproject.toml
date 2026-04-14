@@ -26,7 +26,7 @@ debugpy = "^1.8.0"
 ipykernel = "^6.29.0"
 pandas-stubs = "^2.2.3.241126"
 pyright = "^1.1.391"
-pytest = "^8.2.0"
+pytest = ">=8.2,<10.0"
 pytest-watcher = "~0.4.0"
 viv-cli = { git="https://github.com/METR/vivaria", subdirectory = "cli" }
 ruff = "^0.8.3"
